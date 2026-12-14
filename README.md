@@ -1,4 +1,4 @@
-# Job Application AutoFill Extension
+# Job Application AutoFill Chrome Extension
 
 A lightweight Chrome Extension (Manifest V3) built with React, TypeScript, and Vite that detects online job application fields and populates personal, academic, and portfolio details with a single click.
 
